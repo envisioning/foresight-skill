@@ -1,7 +1,7 @@
 {
   "name": "envisioning-foresight",
   "displayName": "Envisioning Foresight",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Envisioning's foresight method as agent skills: run a cited horizon scan and radar, or check one claim about the future against Hindsight, Envisioning's record of published forecasts graded against what happened. Includes the read-only envisioning.com MCP server.",
   "author": {
     "name": "Envisioning",
