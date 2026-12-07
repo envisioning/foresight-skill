@@ -57,7 +57,7 @@ Then stop and ask the owner to confirm, change or drop each theme. Do not run an
 
 ### 3. Run the brief
 
-Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the period. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". There is no previous briefing, so it is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
+Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the period. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". If the lead has a previous briefing, pass it as `previous`. If it has none, this is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
 
 ### 4. Check every source
 
