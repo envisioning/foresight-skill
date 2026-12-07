@@ -55,17 +55,11 @@ For each theme give:
 
 Then stop and ask the owner to confirm, change or drop each theme. Do not run anything else before the answer. If the owner changes a theme, use the new wording as given.
 
-### 3. Register the themes for research (Envisioning operators only)
-
-This step applies only when you work in Envisioning's own workspace and have the research tooling. Other users skip it and go to step 4.
-
-For each theme the owner confirmed, add a briefing theme with the documented intake command (`pnpm research:intake --add-theme`, in `docs/research-loop/LOOP.md` of the research repository). The research loop then refreshes that theme's technologies first. Name the theme in the slug and title, never the prospect. Never register a theme the owner has not confirmed. If you lack access, skip the step and list each theme's slug, title and description in the log on the lead, so the owner can run it.
-
-### 4. Run the brief
+### 3. Run the brief
 
 Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the quarter. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". There is no previous briefing, so it is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
 
-### 5. Check every source
+### 4. Check every source
 
 Open every link in the draft. A link that does not open, or that does not say what the signal claims, fails.
 
@@ -74,7 +68,7 @@ Open every link in the draft. A link that does not open, or that does not say wh
 - Count what is left per theme. If a theme has fewer than five signals, say so at the top of the draft. Do not pad it. If the draft is below the standard overall, stop and report that to the owner instead of writing it as ready.
 - Update the footer counts to what you opened.
 
-### 6. Write the draft into Starlings
+### 5. Write the draft into Starlings
 
 Use `docs_write` to create `/work/briefs/<org>-<yyyy>-<qn>`, for example `/work/briefs/<org>-2027-q1`. Use the organization's short slug. If the document exists, do not overwrite it: open it and add a new version only when it is your own draft.
 
@@ -88,7 +82,7 @@ The document holds, in this order:
 
 Set the document to internal visibility. A sample is not public until the owner says so.
 
-### 7. Calls for Hindsight
+### 6. Calls for Hindsight
 
 The analyst writes the two or three calls. The agent does not. Once they exist, the agent records them as follows (the format and the steps are in the Hindsight repository, `scripts/envisioning-calls/README.md`):
 
@@ -97,9 +91,9 @@ The analyst writes the two or three calls. The agent does not. Once they exist, 
 3. Paste that block into the document under "Calls for Hindsight".
 4. A call becomes public only when the owner says so, and then through the steps in that README.
 
-### 8. Log on the lead
+### 7. Log on the lead
 
-Add one note to the lead: the confirmed themes, the date drafted, the link to the draft document, and the intake result (themes registered or skipped). When calls exist, add the briefing id and the call ids.
+Add one note to the lead: the confirmed themes, the date drafted, the link to the draft document. When calls exist, add the briefing id and the call ids.
 
 Then tell the owner what is left for the analyst: the position, the "so what", the byline, the calls. Remind the owner that the agent sent nothing and that the owner sends the sample, with a short personal note.
 
