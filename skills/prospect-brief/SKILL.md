@@ -99,7 +99,7 @@ Then tell the owner what is left for the analyst: the position, the "so what", t
 
 ## Check before you hand it over
 
-- The themes were confirmed by the owner before step 3.
+- The themes were confirmed by the owner before step 3 ran.
 - Every signal has a date and a source link that opened.
 - Every ANALYST slot is empty.
 - The prospect's name is not in the title, the calls or the Hindsight record.
