@@ -17,7 +17,7 @@ It needs two tools:
 - The Starlings connector for your workspace (`search`, `open`, `docs_write`), and a Granola connector when the lead's calls are in Granola.
 - The envisioning.com MCP server (`https://www.envisioning.com/mcp`), or its Markdown pages when MCP is not available. The `brief` skill uses it.
 
-Input: one lead (a name, or a Starlings link) and, optionally, the quarter. Without a quarter, use the last full quarter. Ask for the lead if it is missing.
+Input: one lead (a name, or a Starlings link) and, optionally, the period. Without a period, use the last 90 days, or the time since the previous briefing for the same lead, the same as the `brief` skill. Ask for the lead if it is missing.
 
 ## Rules
 
@@ -51,13 +51,13 @@ For each theme give:
 - The theme in the prospect's own words.
 - The provenance: where they said it, with the date.
 - The technologies you expect it to move.
-- One line on why it fits this quarter.
+- One line on why it fits this period.
 
 Then stop and ask the owner to confirm, change or drop each theme. Do not run anything else before the answer. If the owner changes a theme, use the new wording as given.
 
 ### 3. Run the brief
 
-Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the quarter. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". There is no previous briefing, so it is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
+Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the period. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". If the lead has a previous briefing, pass it as `previous`. If it has none, this is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
 
 ### 4. Check every source
 
