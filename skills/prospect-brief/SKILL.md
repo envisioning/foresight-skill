@@ -55,18 +55,11 @@ For each theme give:
 
 Then stop and ask the owner to confirm, change or drop each theme. Do not run anything else before the answer. If the owner changes a theme, use the new wording as given.
 
-### 3. Register the confirmed themes for research
+### 3. Register the themes for research (Envisioning operators only)
 
-For each confirmed theme, add it as a briefing theme, so that the research loop refreshes its technologies first. Use the documented intake command in the core repository, from a checkout with the CMS credentials:
+This step applies only when you work in Envisioning's own workspace and have the research tooling. Other users skip it and go to step 4.
 
-`pnpm research:intake --add-theme <slug> --title "<theme>" --description "<what it covers: the regulation, sectors and regions>" --due <briefing date> --resolve`
-
-Rules for this step:
-
-- The slug and title name the theme, never the prospect.
-- Run it only for themes the owner confirmed. A theme the owner has not confirmed is stored with `--inactive`, or not at all.
-- If the agent has no access to the core repository, skip this step and list the theme slugs, titles and descriptions in the log, so the owner can run it. Say that you skipped it.
-- Do not edit a priority file in a repository. The `briefing_themes` table is the only place.
+For each theme the owner confirmed, add a briefing theme with the documented intake command (`pnpm research:intake --add-theme`, in `docs/research-loop/LOOP.md` of the research repository). The research loop then refreshes that theme's technologies first. Name the theme in the slug and title, never the prospect. Never register a theme the owner has not confirmed. If you lack access, skip the step and list each theme's slug, title and description in the log on the lead, so the owner can run it.
 
 ### 4. Run the brief
 
