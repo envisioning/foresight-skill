@@ -70,7 +70,7 @@ Open every link in the draft. A link that does not open, or that does not say wh
 
 ### 5. Write the draft into Starlings
 
-Use `docs_write` to create `/work/briefs/<org>-<yyyy>-<mm>`, named for the month the period ends, for example `/work/briefs/<org>-2027-03`. Use the organization's short slug. If the document exists, do not overwrite it: open it and add a new version only when it is your own draft.
+Use `docs_write` to create `/work/briefs/<org>-<yyyy>-<qn>`, for example `/work/briefs/<org>-2027-q1`. Use the organization's short slug. If the document exists, do not overwrite it: open it and add a new version only when it is your own draft.
 
 The document holds, in this order:
 
@@ -86,7 +86,7 @@ Set the document to internal visibility. A sample is not public until the owner 
 
 The analyst writes the two or three calls. The agent does not. Once they exist, the agent records them as follows (the format and the steps are in the Hindsight repository, `scripts/envisioning-calls/README.md`):
 
-1. Write the briefing's calls file in a scratch folder outside the repository, copying each call word for word. Leave `visibility` out, so each call is internal. The briefing id is a stable slug of theme and period, never the client's name.
+1. Write the briefing's calls file in a scratch folder outside the repository, copying each call word for word. Leave `visibility` out, so each call is internal. The briefing id is a stable slug of theme and quarter, never the client's name.
 2. From a clone of the Hindsight repository, run `node scripts/envisioning-calls/add.mjs <calls file>`. It validates the file and prints a `hindsight-calls` block. It writes nothing to the repository.
 3. Paste that block into the document under "Calls for Hindsight".
 4. A call becomes public only when the owner says so, and then through the steps in that README.
