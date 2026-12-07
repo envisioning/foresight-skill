@@ -17,7 +17,7 @@ It needs two tools:
 - The Starlings connector for your workspace (`search`, `open`, `docs_write`), and a Granola connector when the lead's calls are in Granola.
 - The envisioning.com MCP server (`https://www.envisioning.com/mcp`), or its Markdown pages when MCP is not available. The `brief` skill uses it.
 
-Input: one lead (a name, or a Starlings link) and, optionally, the quarter. Without a quarter, use the last full quarter. Ask for the lead if it is missing.
+Input: one lead (a name, or a Starlings link) and, optionally, the period. Without a period, use the last 90 days, or the time since the previous briefing for the same lead, the same as the `brief` skill. Ask for the lead if it is missing.
 
 ## Rules
 
@@ -51,13 +51,13 @@ For each theme give:
 - The theme in the prospect's own words.
 - The provenance: where they said it, with the date.
 - The technologies you expect it to move.
-- One line on why it fits this quarter.
+- One line on why it fits this period.
 
 Then stop and ask the owner to confirm, change or drop each theme. Do not run anything else before the answer. If the owner changes a theme, use the new wording as given.
 
 ### 3. Run the brief
 
-Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the quarter. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". There is no previous briefing, so it is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
+Run the `brief` skill (or the `brief` MCP prompt) once with all confirmed themes, for the period. Pass the reader as the role the prospect holds, if the record names one, else leave "[READER]". There is no previous briefing, so it is a first edition. The `brief` skill returns the evidence sections and the empty ANALYST slots.
 
 ### 4. Check every source
 
@@ -70,7 +70,7 @@ Open every link in the draft. A link that does not open, or that does not say wh
 
 ### 5. Write the draft into Starlings
 
-Use `docs_write` to create `/work/briefs/<org>-<yyyy>-<qn>`, for example `/work/briefs/<org>-2027-q1`. Use the organization's short slug. If the document exists, do not overwrite it: open it and add a new version only when it is your own draft.
+Use `docs_write` to create `/work/briefs/<org>-<yyyy>-<mm>`, named for the month the period ends, for example `/work/briefs/<org>-2027-03`. Use the organization's short slug. If the document exists, do not overwrite it: open it and add a new version only when it is your own draft.
 
 The document holds, in this order:
 
@@ -86,7 +86,7 @@ Set the document to internal visibility. A sample is not public until the owner 
 
 The analyst writes the two or three calls. The agent does not. Once they exist, the agent records them as follows (the format and the steps are in the Hindsight repository, `scripts/envisioning-calls/README.md`):
 
-1. Write the briefing's calls file in a scratch folder outside the repository, copying each call word for word. Leave `visibility` out, so each call is internal. The briefing id is a stable slug of theme and quarter, never the client's name.
+1. Write the briefing's calls file in a scratch folder outside the repository, copying each call word for word. Leave `visibility` out, so each call is internal. The briefing id is a stable slug of theme and period, never the client's name.
 2. From a clone of the Hindsight repository, run `node scripts/envisioning-calls/add.mjs <calls file>`. It validates the file and prints a `hindsight-calls` block. It writes nothing to the repository.
 3. Paste that block into the document under "Calls for Hindsight".
 4. A call becomes public only when the owner says so, and then through the steps in that README.
