@@ -50,6 +50,10 @@ A briefing meets all of these, or it does not ship.
 4. Barriers. For each mapped technology, read the barrier lenses in `get_technology`: five lenses, each scored 1 (none) to 5 (blocking), the main barrier and the pages that show it. Where a technology has no barrier scores, say so.
 5. Since last quarter. If a previous briefing is given, read it. List each call it made and each technology it named. For each, say what moved since, with a dated source, and mark it held, moved, wrong or no news. Include the wrong ones. Without a previous briefing, write "First edition. Calls start here."
 6. Confidence. Pick the 2 or 3 claims that drive the timing. Call `search_hindsight` and open the closest forecasts with `get_hindsight_claim`. Report verdicts as published. Quote a hit rate only where Hindsight publishes one (20 or more graded claims, with its interval). Say when the record is thin.
+   - Keep each previous call’s wording, date, deadline and resolution rule. Append changes with dates. Keep internal calls in the private briefing. Never send a sample or put private details in public searches.
+   - For each timing claim, link the closest relevant dated public forecast and its published verdict. Compare it with a newer independent observation. Cite the date, market, unit and source. Include contrary evidence. Distinguish readiness from adoption and assessment dates from export dates.
+   - If comparable data exist, extend the prior trend to the target date. Show the inputs, cutoff and calculation. Label comparisons chosen after the outcome as retrospective. Never use a later model as a historical baseline.
+   - Identify a documented obstacle to adoption and one observable change that would warrant review. For any gap, write [none found] and say what is missing. Explain scope differences before drawing conclusions.
 7. Write the briefing in the template below. Fill the evidence sections. Leave the ANALYST slots empty.
 
 ## Template
@@ -85,7 +89,7 @@ Period covered: [from date] to [to date]
 
 ## So what for [READER]
 
-[ANALYST: what this reader should do or watch in the next 90 days. Leave empty.]
+[ANALYST: what the evidence changes for this reader over the next 90 days, even if the decision stays the same. Leave empty.]
 
 ## What must change
 
@@ -99,7 +103,7 @@ Period covered: [from date] to [to date]
 
 ## How far to trust the timing
 
-[The 2 or 3 timing claims, with the Hindsight verdicts as published and links. Say when the record is thin.]
+[For each timing claim, give the prior forecast and verdict, new evidence, trend comparison, adoption constraint and review trigger. Link sources and flag gaps.]
 
 ---
 Made with Signals: [N] signals read, [M] technologies checked. https://www.envisioning.com/contact
