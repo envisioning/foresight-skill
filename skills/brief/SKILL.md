@@ -26,8 +26,8 @@ The envisioning.com MCP server (`https://www.envisioning.com/mcp`) gives the too
 A briefing meets all of these, or it does not ship.
 
 1. Findings come first. Five to seven signals per theme. Each has who, what, when, a number and a source link. A signal without a date is cut.
-2. The position is two or three calls: "we expect X by [date], confidence [low, medium, high], and we will know because Y." Every call can be graded later in Hindsight.
-3. "Since last quarter" reports what moved on the previous calls, the wrong ones included.
+2. The position is two or three calls: "we expect X by [date], 60% likely, and we will know because Y." Each call is one event with a percentage from 1 to 99, a date and the public source that will settle it. Write "will", never "could". Every call is graded when its date has passed.
+3. "How our calls turned out" lists every call that has come due, the misses included. "Since last quarter" reports what moved on the calls that are still open.
 4. "So what" is written for one named reader.
 5. One named analyst signs it. The byline is a placeholder until the analyst fills it.
 6. The tool appears once, in the footer. No method tour.
@@ -48,13 +48,14 @@ A briefing meets all of these, or it does not ship.
 2. Scan. For each theme, call `signals_feed` for the last 90 days (or since the date of the previous briefing) and `search_site` on the theme. Open the pages you will cite. Collect candidate signals with who, what, when, a number and a link. Keep the best five to seven.
 3. Map. Find the technologies the theme moves: `search_technologies` on the theme, then `get_technology` for the 3 to 6 strongest, `related` for the top 2, and `graph_neighbors` for the drivers (what pushes or holds each one back) and typed relations. Call `get_page` on `/technologies` to read what is trending. When several hubs cover one technology, read the canonical node (`get_technology` with `canonical: true`).
 4. Barriers. For each mapped technology, read the barrier lenses in `get_technology`: five lenses, each scored 1 (none) to 5 (blocking), the main barrier and the pages that show it. Where a technology has no barrier scores, say so.
-5. Since last quarter. If a previous briefing is given, read it. List each call it made and each technology it named. For each, say what moved since, with a dated source, and mark it held, moved, wrong or no news. Include the wrong ones. Without a previous briefing, write "First edition. Calls start here."
-6. Confidence. Pick the 2 or 3 claims that drive the timing. Call `search_hindsight` and open the closest forecasts with `get_hindsight_claim`. Report verdicts as published. Quote a hit rate only where Hindsight publishes one (20 or more graded claims, with its interval). Say when the record is thin.
+5. How our calls turned out. List every call from the previous briefing whose date has passed, by due date. Keep its wording, percentage and date. Copy the verdict from the briefing's "Hindsight verdicts" record, with the source that settled it. Never grade a call yourself: without a verdict, write "[not graded yet]". Leave no miss out. If no call has come due, write "No call has come due yet. The next one is due [date]." Give no hit rate below 20 graded calls.
+6. Since last quarter. If a previous briefing is given, read it. List each call that is still open and each technology it named. For each, say what moved since, with a dated source, and mark it held, moved or no news. Without a previous briefing, write "First edition. Calls start here."
+7. Confidence. Pick the 2 or 3 claims that drive the timing. Call `search_hindsight` and open the closest forecasts with `get_hindsight_claim`. Report verdicts as published. Quote a hit rate only where Hindsight publishes one (20 or more graded claims, with its interval). Say when the record is thin.
    - Keep each previous call’s wording, date, deadline and resolution rule. Append changes with dates. Keep internal calls in the private briefing. Never send a sample or put private details in public searches.
    - For each timing claim, link the closest relevant dated public forecast and its published verdict. Compare it with a newer independent observation. Cite the date, market, unit and source. Include contrary evidence. Distinguish readiness from adoption and assessment dates from export dates.
    - If comparable data exist, extend the prior trend to the target date. Show the inputs, cutoff and calculation. Label comparisons chosen after the outcome as retrospective. Never use a later model as a historical baseline.
    - Identify a documented obstacle to adoption and one observable change that would warrant review. For any gap, write [none found] and say what is missing. Explain scope differences before drawing conclusions.
-7. Write the briefing in the template below. Fill the evidence sections. Leave the ANALYST slots empty.
+8. Write the briefing in the template below. Fill the evidence sections. Leave the ANALYST slots empty.
 
 ## Template
 
@@ -80,12 +81,16 @@ Period covered: [from date] to [to date]
 
 [ANALYST: two or three calls. Leave empty.]
 
-1. We expect [X] by [date]. Confidence: [low, medium or high]. We will know because [Y].
+1. We expect [one event, with a number] by [date]. Likelihood: [1 to 99]%. We will know because [public source and what it will show].
 2. ...
+
+## How our calls turned out
+
+[Each call that has come due: its wording, percentage and date, then hit, miss or [not graded yet], and the source that settled it. Or "No call has come due yet. The next one is due [date]." Leave this section out of a first edition.]
 
 ## Since last quarter
 
-[Each earlier call with: held, moved, wrong or no news, and a dated source. Or "First edition. Calls start here."]
+[Each open call with: held, moved or no news, and a dated source. Or "First edition. Calls start here."]
 
 ## So what for [READER]
 
@@ -120,5 +125,6 @@ With two to four themes, repeat "What we found" and "What must change" per theme
 - Every signal has a date.
 - Every number traces to a page you opened.
 - Every ANALYST slot is empty.
+- Every call that has come due is listed, the misses included.
 - Headings are sentence case. No em dashes or en dashes. No "X, not Y".
 - The tool appears once, in the footer.

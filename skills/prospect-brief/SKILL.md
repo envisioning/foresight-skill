@@ -84,7 +84,7 @@ Set the document to internal visibility. A sample is not public until the owner 
 
 ### 6. Calls for Hindsight
 
-The analyst writes the two or three calls. The agent does not. Once they exist, the agent records them as follows (the format and the steps are in the Hindsight repository, `scripts/envisioning-calls/README.md`):
+The analyst writes the two or three calls, each with a percentage from 1 to 99. The agent does not. Once they exist, the agent records them as follows (the format and the steps are in the Hindsight repository, `scripts/envisioning-calls/README.md`):
 
 1. Write the briefing's calls file in a scratch folder outside the repository, copying each call word for word. Leave `visibility` out, so each call is internal. The briefing id is a stable slug of theme and quarter, never the client's name.
 2. From a clone of the Hindsight repository, run `node scripts/envisioning-calls/add.mjs <calls file>`. It validates the file and prints a `hindsight-calls` block. It writes nothing to the repository.
