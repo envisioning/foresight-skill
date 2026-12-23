@@ -28,7 +28,7 @@ The skills are free and public.
 In a Claude Code session, run:
 
 ```
-/plugin marketplace add envisioning/foresight-skill
+/plugin marketplace add envisioning/skills
 /plugin install envisioning-foresight@envisioning
 ```
 
