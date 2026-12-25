@@ -55,7 +55,8 @@ research/charts/
 - Save clean, tidy tabular data to `data.csv`. Verify axis bounds, units, and totals.
 
 ### 4. Render House-Style SVG (Data-as-Code)
-- Write `chart.config.json` specifying `type` (`line`, `stacked-bar`, or `small-multiples`), series colors, scale (`linear` or `log`), reference lines, and callouts.
+- Write `chart.config.json` specifying `type` (`line`, `stacked-bar`, `bar`, `horizontal-bar`, `scatter`, or `small-multiples`), series colors, scale (`linear` or `log`), reference lines, and callouts.
+- **Projections & forecasts (mandatory):** Whenever a chart includes projected/estimated future values, set `projectionStart` (the first forecast x-axis value) and `projectionLabel` (`PROJECTION · AS OF <MON YYYY>` matching `dates.source_published`). The renderer automatically shades the forecast zone, draws a vertical dashed "as of" boundary line, and styles forecast lines/bars as dashed/outlined.
 - Run:
   ```bash
   node /Users/mz/Dev/Envisioning/research/charts/renderer/render.mjs
