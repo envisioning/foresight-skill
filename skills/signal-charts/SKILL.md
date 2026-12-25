@@ -29,10 +29,12 @@ research/charts/
 
 ## Workflow (5 Stages)
 
-### 1. Intake (Backlog or Recurring Scan)
-- **Backlog mode:** Read any files, images, or URL lists dropped into `research/charts/inbox/` (e.g., saved "AI Charts" folders or bookmark exports).
-- **Recurring scan mode:** Check the watchlist in `research/charts/sources.yaml` for new posts or reports.
-- Deduplicate against `research/charts/registry.json` by primary source URL and metric before ingesting.
+### 1. Intake & Editorial Scope ("Our World in Data for Tech & AI")
+- **Scope:** Envisioning is international and technology-focused. Prioritize **global** datasets on AI, compute, energy/data centers, robotics, biotech, software economics, and cross-country technology adoption.
+- **Reject US-centric domestic macro/politics/housing** (e.g., US homebuyer age, US trust in government, general US payrolls) unless it measures a direct frontier-technology shift.
+- **Backlog mode:** Read any files, images, or URL lists dropped into `content/charts/inbox/` or iCloud `AI Facts`.
+- **Recurring scan mode:** Check the watchlist in `content/charts/sources.yaml` (Our World in Data, Epoch AI, Stanford HAI AI Index, IEA Energy & AI, OECD AI Observatory, IFR Robotics, Anthropic Research, etc.).
+- Deduplicate against `content/charts/registry.json` by primary source URL and metric before ingesting.
 
 ### 2. Source-Trace, Corroborate & Date (Mandatory Gate)
 - **Never republish unverified graphs.** Every chart must pass the **Corroboration Gate** before publishing:
