@@ -6,6 +6,7 @@ These four skills let your AI agent use Envisioning's foresight method and resea
 - **forecast-check** checks one claim about the future. The agent pins the claim down (what, by whom, by when, measured how), looks up how similar published forecasts were graded, reads the readiness of the technology involved, and tells you how much weight to give the claim, with every source cited.
 - **brief** writes one cited brief on the technologies that will reshape a domain by a year. The agent scans the research, maps related technologies and organisations, adds recent Signals briefs, checks the timing against Hindsight, and links every claim.
 - **prospect-brief** drafts a sample briefing for one prospect before any call. The agent reads the lead in Starlings, proposes two or three themes in the prospect's own words for the owner to confirm, runs the brief, checks every source link, and writes the draft with the analyst sections empty. It sends nothing. It needs a Starlings connector.
+- **signal-charts** discovers, corroborates, dates, and renders empirical tech and AI charts from primary sources (Our World in Data, Epoch AI, IEA, IFR, Stanford HAI) into Envisioning house-style SVGs backed by CSV data, exposed on envisioning.com/charts and envisioning.com/mcp.
 
 The agent pulls data from Envisioning's open research: thousands of technologies with readiness scores, a technology vocabulary, and Hindsight, a dataset of published forecasts graded against what happened. It cites envisioning.com permalinks for everything it uses from us.
 
